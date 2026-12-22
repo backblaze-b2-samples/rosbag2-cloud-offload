@@ -386,3 +386,5 @@ MIT License - see [LICENSE](LICENSE) for details.
 ## Related projects
 
 **Claude Agent B2 Skill** — manage Backblaze B2 from your terminal using natural language (list/search, audits, stale or large file detection, security checks, safe cleanup). Repo: [claude-skill-b2-cloud-storage](https://github.com/backblaze-b2-samples/claude-skill-b2-cloud-storage).
+
+**MCAP robot log archive** — archive MCAP robot recordings in Backblaze B2, index their topics in Parquet, and read one topic over a time window back with ranged GET requests instead of downloading the whole log. Repo: [mcap-b2-robot-log-archive](https://github.com/backblaze-b2-samples/mcap-b2-robot-log-archive).
